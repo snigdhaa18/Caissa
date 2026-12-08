@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ChessVision AI</string>
+    <string name="tagline">Scan your chessboard. Discover the strongest moves. Understand the strategy behind every decision.</string>
+</resources>
