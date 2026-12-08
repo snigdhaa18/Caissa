@@ -127,7 +127,7 @@ fun HomeScreen(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = "ChessVision",
+                    text = CaissaPersona.NAME,
                     fontSize = 30.sp,
                     fontWeight = FontWeight.Bold,
                     letterSpacing = (-0.8).sp,

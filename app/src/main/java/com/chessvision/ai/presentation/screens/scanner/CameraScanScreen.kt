@@ -172,7 +172,7 @@ fun CameraScanScreen(
                             )
                             Spacer(modifier = Modifier.height(6.dp))
                             Text(
-                                text = "ChessVision AI needs rear camera access to detect physical chessboards and track moves in real time.",
+                                text = "Caissa needs rear camera access to detect physical chessboards and track moves in real time.",
                                 style = MaterialTheme.typography.bodyMedium,
                                 color = TextSecondary
                             )

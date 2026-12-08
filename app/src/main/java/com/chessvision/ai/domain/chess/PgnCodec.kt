@@ -19,7 +19,7 @@ object PgnCodec {
     fun toPgn(
         startFen: String = ChessBoard.STARTING_FEN,
         uciMoves: List<String>,
-        event: String = "ChessVision AI Analysis",
+        event: String = "Caissa Analysis",
         result: String = "*"
     ): String {
         val sb = StringBuilder()

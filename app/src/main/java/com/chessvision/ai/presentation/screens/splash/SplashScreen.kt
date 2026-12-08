@@ -74,14 +74,14 @@ fun SplashScreen(
             CaissaAvatar(size = 104.dp)
             Spacer(modifier = Modifier.height(20.dp))
             Text(
-                text = "ChessVision AI",
+                text = CaissaPersona.NAME,
                 style = MaterialTheme.typography.displaySmall,
                 fontWeight = FontWeight.Bold,
                 color = TextPrimary
             )
             Spacer(modifier = Modifier.height(6.dp))
             Text(
-                text = "Guided by ${CaissaPersona.NAME} • ${CaissaPersona.TITLE}",
+                text = CaissaPersona.TITLE,
                 style = MaterialTheme.typography.bodyMedium,
                 color = TextSecondary
             )
