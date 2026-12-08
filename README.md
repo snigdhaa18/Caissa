@@ -1,10 +1,10 @@
-# ChessVision AI
+# Caissa
 
-**Intelligent Chess Analysis & AI Chess Coach for Android**
+**Intelligent Chess Analysis & Voice Guide for Android**
 
-> *"Scan your chessboard. Discover the strongest moves. Understand the strategy behind every decision."*
+> *"I am Caissa, the goddess of chess. Show me any board, and I will reveal the strongest move and the wisdom behind it."*
 
-ChessVision AI is an Android application built with **Kotlin**, **Jetpack Compose**, **Material 3**, **CameraX**, **OpenCV**, **TensorFlow Lite**, **Stockfish 17 (UCI)**, **Room**, and **DataStore** that turns your smartphone into an intelligent physical chessboard scanner, tactical/positional analysis engine, and interactive chess coach.
+Caissa is an Android application built with **Kotlin**, **Jetpack Compose**, **Material 3**, **CameraX**, **OpenCV**, **TensorFlow Lite**, **Stockfish 17 (UCI)**, **Room**, and **DataStore** that turns your smartphone into an intelligent physical chessboard scanner, tactical/positional analysis engine, and interactive chess guide.
 
 ---
 
